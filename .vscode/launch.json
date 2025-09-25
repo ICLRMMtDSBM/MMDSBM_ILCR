@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Schrödinger Bridge",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--config",
+                "biotine_unet_image32"
+            ]
+        },
+        {
+            "name": "Debug Schrödinger Bridge Inference",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--inference",
+                "--experiment_path",
+                "experiments_debug/phate_multi_sigma_dim_s13_06",
+                "--weight_epoch",
+                "32",
+                "--n_runs",
+                "5"
+            ]
+        }
+    ]
+}
